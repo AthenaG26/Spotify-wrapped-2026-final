@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02 Total Minutes — Spotify Wrapped 2026 Data</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="1">
+
+  <header class="top-header">
+    <a href="index.html" title="Back to Intro" aria-label="Home">
+      <img src="images/spotify-icon.png" class="home-btn">
+    </a>
+    <div class="brand-title">
+      <h1>Spotify Wrapped</h1>
+      <div class="brand-subtitle">
+        <span>2026 Data</span>
+        <span class="live-dot"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div class="stage">
+      <a href="index.html" class="outer-arrow" aria-label="Previous Page">‹</a>
+
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div>
+            <div class="progress-row">
+              <div class="progress-track completed"><div class="progress-fill"></div></div>
+              <div class="progress-track active"><div class="progress-fill"></div></div>
+              <div class="progress-track"><div class="progress-fill"></div></div>
+              <div class="progress-track"><div class="progress-fill"></div></div>
+            </div>
+
+            <div class="screen-top-bar">
+              <div class="user-dropdown" id="userDropdown">
+                <button class="user-pill" onclick="toggleDropdown()">
+                  <span class="avatar-badge" id="currentAvatar">A</span>
+                  <span id="currentUsername">@alex_m</span>
+                  <span>▾</span>
+                </button>
+                <div class="dropdown-menu" id="dropdownMenu"></div>
+              </div>
+              <button class="pause-btn" id="pauseBtn" onclick="togglePause()" title="Pause/Play">❚❚</button>
+            </div>
+          </div>
+
+          <section class="slide-content">
+            <div class="slide-eyebrow">TOTAL MINUTES</div>
+            <div class="big-stat" id="statMinutes">42,850</div>
+            <div class="stat-caption">MINUTES LISTENING</div>
+          </section>
+
+          <div class="screen-bottom-nav">
+            <a href="index.html" class="nav-pill-btn">‹ PREV</a>
+            <a href="genres.html" class="nav-pill-btn">NEXT ›</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="genres.html" class="outer-arrow" aria-label="Next Page">›</a>
+    </div>
+
+    <aside class="right-sidebar" id="rightSidebar"></aside>
+  </main>
+
+  <footer class="footer-pill">
+    <strong>Interactive Showcase</strong>
+    Spotify Wrapped 2026 Data Explorer
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
