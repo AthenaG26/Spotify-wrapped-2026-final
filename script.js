@@ -2,7 +2,7 @@ const USERS = [
   {
     id: "John Doe",
     username: "@GlobalData",
-    initial: "G",
+    avatar: "images/spotify-icon.png",
     minutes: "15,800",
     totalGenres: 22-319,
     age: 21,
@@ -17,7 +17,7 @@ const USERS = [
   {
     id: "Athena",
     username: "@Tunasuri",
-    initial: "A",
+    avatar: "images/athenapfp.jpg",
     minutes: "95,947",
     totalGenres: 273,
     age: 22,
@@ -32,7 +32,7 @@ const USERS = [
   {
     id: "Genni",
     username: "@Ghostnni",
-    initial: "G",
+    avatar: "images/gennipfp.jpg",
     minutes: "18,270",
     totalGenres: 303,
     age: 29,
@@ -47,7 +47,7 @@ const USERS = [
   {
     id: "Jenicca",
     username: "@soda",
-    initial: "J",
+    avatar: "images/jenpfp.jpg",
     minutes: "29,723",
     totalGenres: 298,
     age: 22,
@@ -77,7 +77,7 @@ const USERS = [
   {
     id: "Wendy",
     username: "@w",
-    initial: "W",
+    avatar: "images/wendypfp.jpg",
     minutes: "39,679",
     totalGenres: 237,
     age: 37,
@@ -108,18 +108,21 @@ function renderDropdown() {
   const menu = document.getElementById("dropdownMenu");
   if (!menu) return;
 
-  menu.innerHTML = USERS.map((user, idx) => `
+   menu.innerHTML = USERS.map((user, idx) => `
     <button class="dropdown-item ${idx === currentUserIndex ? 'active' : ''}" onclick="selectUser(${idx})">
       <span class="dropdown-item-left">
-        <span class="avatar-badge">${user.initial}</span>
+        <span class="avatar-badge">
+          <img src="${user.avatar}" alt="${user.username}" />
+        </span>
         <span>${user.username}</span>
       </span>
       <span>${idx === currentUserIndex ? '✓' : ''}</span>
     </button>
   `).join("");
 
-  const activeUser = USERS[currentUserIndex];
-  document.getElementById("currentAvatar").textContent = activeUser.initial;
+   const activeUser = USERS[currentUserIndex];
+  document.getElementById("currentAvatar").innerHTML = 
+    `<img src="${activeUser.avatar}" alt="${activeUser.username}" />`;
   document.getElementById("currentUsername").textContent = activeUser.username;
 }
 
