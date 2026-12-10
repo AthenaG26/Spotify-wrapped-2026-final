@@ -62,7 +62,7 @@ const USERS = [
   {
     id: "Tishan",
     username: "@gyrox",
-    initial: "T",
+    avatar: "images/tishanpfp.jpg",
     minutes: "46,723",
     totalGenres: 250,
     age: 23,
