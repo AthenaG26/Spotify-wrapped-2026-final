@@ -4,7 +4,7 @@ const USERS = [
     username: "@GlobalData",
     avatar: "images/spotify-icon.png",
     minutes: "15,800",
-    totalGenres: 22-319,
+    totalGenres: 170,
     age: 21,
     topGenres: [
       { name: "Reggaeton", share: 32, color: "#332C8C" },
