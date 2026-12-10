@@ -37,11 +37,11 @@ const USERS = [
     totalGenres: 303,
     age: 29,
     topGenres: [
-      { name: "number1", share: 38, color: "#332C8C" },
-      { name: "number2", share: 22, color: "#e5f86b" },
-      { name: "number3", share: 17, color: "#8aeb88" },
-      { name: "number4", share: 13, color: "#5850B8" },
-      { name: "number5", share: 10, color: "#1E1959" }
+      { name: "Europop", share: 38, color: "#332C8C" },
+      { name: "Japanese VGM", share: 22, color: "#e5f86b" },
+      { name: "Bedroom Pop", share: 17, color: "#8aeb88" },
+      { name: "Anime Rap", share: 13, color: "#5850B8" },
+      { name: "Nightcore", share: 10, color: "#1E1959" }
     ]
   },
   {
