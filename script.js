@@ -67,11 +67,11 @@ const USERS = [
     totalGenres: 250,
     age: 23,
     topGenres: [
-      { name: "number1", share: 34, color: "#332C8C" },
-      { name: "number2", share: 24, color: "#e5f86b" },
-      { name: "number3", share: 18, color: "#8aeb88" },
-      { name: "number4", share: 14, color: "#5850B8" },
-      { name: "number5", share: 10, color: "#1E1959" }
+      { name: "Underground Hip Hop", share: 34, color: "#332C8C" },
+      { name: "Pop Rap", share: 24, color: "#e5f86b" },
+      { name: "Hyperpop", share: 18, color: "#8aeb88" },
+      { name: "Art Pop", share: 14, color: "#5850B8" },
+      { name: "Bedroom Pop", share: 10, color: "#1E1959" }
     ]
   },
   {
